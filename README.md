@@ -11,6 +11,12 @@
 | **유형** | 팀 프로젝트 · 백엔드 담당 (코리아IT 아카데미 파이널 프로젝트) |
 | **담당** | 뉴스 · 커뮤니티 · 북마크 · 실시간 채팅 · AI 회의 어시스턴트 |
 
+## 📊 내 기여
+
+- 팀 레포 커밋 114개 · 병합 PR 148개 중 **43개**
+- 대표 PR: [#50 실시간 채팅](https://github.com/gb-globalgates/back/pull/50) · [#59 채팅 차단](https://github.com/gb-globalgates/back/pull/59) · [#99 AI 회의 어시스턴트(video_ai)](https://github.com/gb-globalgates/back/pull/99) · [#19 뉴스 · 북마크](https://github.com/gb-globalgates/back/pull/19) · [#91 QA + 캐시(@Cacheable) 적용](https://github.com/gb-globalgates/back/pull/91) · [#130 로그인 · 가입 반응형](https://github.com/gb-globalgates/back/pull/130)
+- 전체 목록: [내가 올린 PR](https://github.com/gb-globalgates/back/pulls?q=is%3Apr+author%3Afullypigchan+is%3Amerged) · [내 커밋](https://github.com/gb-globalgates/back/commits?author=fullypigchan)
+
 ## 🛠️ Tech Stack
 
 - **Backend** — Java 17, Spring Boot 3.5, Spring Security(JWT 쿠키), OAuth2 (Google · Naver · Kakao · Facebook)
